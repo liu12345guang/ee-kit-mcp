@@ -58,7 +58,7 @@ readable JSON text payload and `structuredContent` with a schema.
 Requirements: Python 3.11 or newer and [uv](https://docs.astral.sh/uv/).
 
 ```powershell
-git clone https://github.com/<your-account>/ee-kit-mcp.git
+git clone https://github.com/liu12345guang/AI-Agent.git
 cd ee-kit-mcp
 uv sync
 uv run ee-kit-mcp

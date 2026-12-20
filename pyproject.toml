@@ -31,6 +31,11 @@ dependencies = [
 [project.scripts]
 ee-kit-mcp = "ee_kit_mcp.server:main"
 
+[project.urls]
+Homepage = "https://github.com/liu12345guang/AI-Agent"
+Repository = "https://github.com/liu12345guang/AI-Agent"
+Issues = "https://github.com/liu12345guang/AI-Agent/issues"
+
 [dependency-groups]
 dev = [
     "anyio>=4.9",
