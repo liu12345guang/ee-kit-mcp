@@ -4,6 +4,8 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+[![CI](https://github.com/liu12345guang/ee-kit-mcp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/liu12345guang/ee-kit-mcp/actions/workflows/ci.yml)
+
 EE-Kit 是一个本地 [Model Context Protocol](https://modelcontextprotocol.io/)
 （MCP）服务器，为 LLM 客户端提供六个聚焦的电子学计算工具。Agent 不再靠心算
 电阻、单位换算和标准值，而是调用只读工具，得到**类型化数值，以及背后的公式、
@@ -19,7 +21,7 @@ EE-Kit 同时处理另一半：
 - **结构化输出**：包括公式、假设和机器可读的警告代码。
 - **只读工具**（`readOnlyHint: true`、`openWorldHint: false`）；当前服务器不写
   文件、不访问网络，也不依赖外部服务。
-- **范围小而可审查**：六个一阶近似计算，容易测试，也容易向别人解释。
+- **范围小而可审查**：六个聚焦的基础计算，容易测试，也容易向别人解释。
 - **真正的 MCP 接口**：stdio 传输、带类型的 JSON Schema 输入、结构化结果、两个
   参考资源，以及覆盖内存调用和子进程启动的测试。
 
@@ -52,7 +54,7 @@ Schema 的 `structuredContent`。
 环境要求：Python 3.11 或更高版本，以及 [uv](https://docs.astral.sh/uv/)。
 
 ```powershell
-git clone https://github.com/liu12345guang/AI-Agent.git
+git clone https://github.com/liu12345guang/ee-kit-mcp.git
 cd ee-kit-mcp
 uv sync
 uv run ee-kit-mcp

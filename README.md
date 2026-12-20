@@ -4,6 +4,8 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+[![CI](https://github.com/liu12345guang/ee-kit-mcp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/liu12345guang/ee-kit-mcp/actions/workflows/ci.yml)
+
 EE-Kit is a local [Model Context Protocol](https://modelcontextprotocol.io/) (MCP)
 server that gives LLM clients six focused electronics calculators. Instead of
 doing component arithmetic in its head, an agent calls a read-only tool and gets
@@ -22,8 +24,8 @@ the other half too:
   codes.
 - **Read-only tools** (`readOnlyHint: true`, `openWorldHint: false`); the current
   server has no writes, network access, or external services.
-- **Small, reviewable scope**: six first-order checks that are easy to test and
-  easy to explain.
+- **Small, reviewable scope**: six focused checks that are easy to test and easy
+  to explain.
 - **A real MCP interface**: stdio transport, typed JSON Schema inputs, structured
   results, two reference resources, and tests that exercise both in-memory and
   subprocess launch paths.
@@ -58,7 +60,7 @@ readable JSON text payload and `structuredContent` with a schema.
 Requirements: Python 3.11 or newer and [uv](https://docs.astral.sh/uv/).
 
 ```powershell
-git clone https://github.com/liu12345guang/AI-Agent.git
+git clone https://github.com/liu12345guang/ee-kit-mcp.git
 cd ee-kit-mcp
 uv sync
 uv run ee-kit-mcp

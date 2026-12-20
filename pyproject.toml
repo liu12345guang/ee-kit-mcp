@@ -32,9 +32,9 @@ dependencies = [
 ee-kit-mcp = "ee_kit_mcp.server:main"
 
 [project.urls]
-Homepage = "https://github.com/liu12345guang/AI-Agent"
-Repository = "https://github.com/liu12345guang/AI-Agent"
-Issues = "https://github.com/liu12345guang/AI-Agent/issues"
+Homepage = "https://github.com/liu12345guang/ee-kit-mcp"
+Repository = "https://github.com/liu12345guang/ee-kit-mcp"
+Issues = "https://github.com/liu12345guang/ee-kit-mcp/issues"
 
 [dependency-groups]
 dev = [
